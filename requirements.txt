@@ -1,0 +1,22 @@
+# Core
+fastapi>=0.111.0
+uvicorn>=0.30.0
+jinja2>=3.1.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# ML / Embeddings
+numpy>=2.0.0
+sentence-transformers>=5.0.0
+huggingface-hub>=0.20.0
+
+# Vector DB
+chromadb>=1.0.0
+
+# Document Parsing
+pypdf>=6.0.0
+pandas>=2.0.0
+
+# Networking
+requests>=2.31.0

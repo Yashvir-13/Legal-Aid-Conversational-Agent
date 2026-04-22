@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# Data (large PDF/ChromaDB files — download separately)
+data/legal_documents/statutes/
+data/legal_documents/gazette_pdfs/
+data/legal_documents/judgments/
+data/legal_documents/forms_and_templates/
+data/legal_documents/translations/
+data/legal_documents/research_datasets/
+data/legal_documents/benchmarks/
+data/processed/
+*.zip
+
+# Model cache
+*.safetensors
+*.bin
+*.onnx
+*.pt
+
+# OS
+.DS_Store
+*.sqlite3
+*.db

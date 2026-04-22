@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ app_name }}</title>
+  <meta name="description" content="AI-powered legal aid chatbot for Indian law with retrieval-augmented grounded answers, rejection guardrails, and legal document draft generation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css?v=3">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L2 7 L12 12 L22 7 Z"/><path d="M2 17 L12 22 L22 17"/><path d="M2 12 L12 17 L22 12"/></svg>
+          <span class="logo-text">NyayaBot</span>
+        </div>
+        <button class="icon-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <svg id="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item active" data-panel="chat">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Chat
+        </button>
+        <button class="nav-item" data-panel="knowledge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          Knowledge Base
+        </button>
+        <button class="nav-item" data-panel="drafts">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          Drafts
+        </button>
+      </nav>
+
+      <div class="sidebar-stats">
+        <div class="stat-card">
+          <span class="stat-label">Index Size</span>
+          <span class="stat-value" id="index-size">{{ index_size }}</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">LLM</span>
+          <span class="stat-value small">{{ llm_model.split('/')[-1] }}</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Embeddings</span>
+          <span class="stat-value small">{{ embedding_model.split('/')[-1] }}</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Chat Panel -->
+      <section class="panel active" id="panel-chat">
+        <div class="panel-header">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <h1>Legal Assistant</h1>
+              <p class="panel-subtitle">Answers grounded in indexed Indian legal documents. Ask about statutes, procedures, rights, or legal provisions.</p>
+            </div>
+            <button class="action-btn secondary" id="clear-chat-btn" title="Clear conversation">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+              Clear
+            </button>
+          </div>
+        </div>
+        <div class="chat-container" id="chat-container">
+          <div class="chat-messages" id="chat-messages">
+            <div class="message assistant">
+              <div class="message-avatar">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 L2 7 L12 12 L22 7 Z"/><path d="M2 17 L12 22 L22 17"/><path d="M2 12 L12 17 L22 12"/></svg>
+              </div>
+              <div class="message-content">
+                <div class="message-text">
+                  Welcome! I'm your Indian Legal Aid Assistant. Ask me about FIRs, bail procedures, criminal law sections, constitutional rights, motor vehicle regulations, domestic violence protection, juvenile justice, and more.
+                  <br><br>
+                  My answers are grounded in the <strong>BNS, BNSS, BSA</strong>, and other indexed statutes. If I don't have strong enough evidence, I'll let you know honestly.
+                </div>
+              </div>
+            </div>
+          </div>
+          <form class="chat-input-area" id="chat-form">
+            <div class="input-wrapper">
+              <textarea id="chat-query" rows="1" placeholder="Ask about FIR filing, bail procedure, rights under BNS, domestic violence, POCSO..." maxlength="4000"></textarea>
+              <button class="send-btn" type="submit" id="send-btn" title="Send">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+            </div>
+            <span class="input-hint">Press Enter to send, Shift+Enter for new line</span>
+          </form>
+        </div>
+      </section>
+
+      <!-- Knowledge Base Panel -->
+      <section class="panel" id="panel-knowledge">
+        <div class="panel-header">
+          <h1>Knowledge Base</h1>
+          <p class="panel-subtitle">Scan source folders and rebuild the vector index after adding new legal documents.</p>
+        </div>
+        <div class="kb-content">
+          <div class="kb-actions">
+            <button id="scan-btn" class="action-btn secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              Scan Folders
+            </button>
+            <button id="rebuild-btn" class="action-btn primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              Rebuild Index
+            </button>
+          </div>
+          <div class="kb-output-card">
+            <div class="kb-output-header">
+              <span>Output</span>
+              <span class="badge" id="files-badge">{{ source_folders|length }} folders</span>
+            </div>
+            <pre id="scan-output" class="kb-output">Source folders: {{ source_folders|join(', ') }}</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- Drafts Panel -->
+      <section class="panel" id="panel-drafts">
+        <div class="panel-header">
+          <h1>Draft Generator</h1>
+          <p class="panel-subtitle">Create a first draft of common legal documents for lawyer review.</p>
+        </div>
+        <div class="drafts-content">
+          <form id="draft-form" class="draft-form">
+            <div class="form-group">
+              <label for="draft-type">Document Type</label>
+              <select id="draft-type">
+                <option value="affidavit">Affidavit</option>
+                <option value="legal_notice">Legal Notice</option>
+                <option value="rental_agreement">Rental Agreement</option>
+                <option value="police_complaint">Police Complaint</option>
+                <option value="bail_application">Bail Application Notes</option>
+              </select>
+            </div>
+            <div id="draft-dynamic-fields" class="draft-fields-grid">
+              <!-- Dynamic fields will be injected here by JS -->
+            </div>
+            <button class="action-btn primary" type="submit" id="draft-submit-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Generate Draft
+            </button>
+          </form>
+          <div id="draft-response" class="draft-output">
+            <p class="placeholder-text">Select a document type and fill in the fields to generate a draft.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/app.js?v=3"></script>
+</body>
+</html>

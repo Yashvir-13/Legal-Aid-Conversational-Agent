@@ -1,0 +1,170 @@
+[
+  {
+    "category": "statute",
+    "name": "Bharatiya Nyaya Sanhita 2023",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/bns_2023_official_mha.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/2024-04/250883_english_01042024.pdf",
+    "detail": ""
+  },
+  {
+    "category": "statute",
+    "name": "Bharatiya Sakshya Adhiniyam 2023",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/bsa_2023_official_mha.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/2024-04/250882_english_01042024_0.pdf",
+    "detail": ""
+  },
+  {
+    "category": "statute",
+    "name": "Bharatiya Nagarik Suraksha Sanhita 2023",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/bnss_2023_official_mha.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/2024-04/250884_2_english_01042024.pdf",
+    "detail": ""
+  },
+  {
+    "category": "notification",
+    "name": "BNS commencement notification",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/gazette_pdfs/bns_commencement_notification_2024-02-23.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/BhartiyaNyayaSanhita_24022024.pdf",
+    "detail": ""
+  },
+  {
+    "category": "notification",
+    "name": "BSA commencement notification",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/gazette_pdfs/bsa_commencement_notification_2024-02-23.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/BharatiyaSakshyaAdhiniyam_24022024.pdf",
+    "detail": ""
+  },
+  {
+    "category": "notification",
+    "name": "BNSS commencement notification",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/gazette_pdfs/bnss_commencement_notification_2024-02-23.pdf",
+    "status": "downloaded",
+    "source": "https://www.mha.gov.in/sites/default/files/BharatiyaNagarikSurakshaSanhita_24022024.pdf",
+    "detail": ""
+  },
+  {
+    "category": "constitution",
+    "name": "Constitution of India 2024 English",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/constitution_of_india_2024_english.pdf",
+    "status": "downloaded",
+    "source": "https://www.legislative.gov.in/static/uploads/2025/07/86f73abe946eaefe5da5707583fa788a.pdf",
+    "detail": ""
+  },
+  {
+    "category": "constitution",
+    "name": "Constitution of India 2024 diglot Hindi-English",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/translations/constitution_of_india_2024_diglot_hindi_english.pdf",
+    "status": "downloaded",
+    "source": "https://www.legislative.gov.in/static/uploads/2025/08/cb1b190ea633a1746368ed1fac35fb30.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "Legal Services Authorities Act 1987",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/legal_services_authorities_act_1987.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/10960/1/the_legal_service_authorities_act%2C_1987.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "Digital Personal Data Protection Act 2023",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/digital_personal_data_protection_act_2023.pdf",
+    "status": "failed",
+    "source": "https://www.meity.gov.in/writereaddata/files/Digital%20Personal%20Data%20Protection%20Act%202023.pdf",
+    "detail": "404 Client Error: Not Found for url: https://www.meity.gov.in/writereaddata/files/Digital%20Personal%20Data%20Protection%20Act%202023.pdf"
+  },
+  {
+    "category": "supporting_act",
+    "name": "Information Technology Act 2000",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/information_technology_act_2000.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/1999/3/A2000-21.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "Protection of Women from Domestic Violence Act 2005",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/protection_of_women_from_domestic_violence_act_2005.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/2021/5/A2005-43.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "Juvenile Justice (Care and Protection of Children) Act 2015",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/juvenile_justice_act_2015.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/2148/1/a2016-2.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "SC/ST (Prevention of Atrocities) Act 1989",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/sc_st_prevention_of_atrocities_act_1989.pdf",
+    "status": "failed",
+    "source": "https://legislative.gov.in/sites/default/files/A1989-33.pdf",
+    "detail": "404 Client Error: Not Found for url: https://www.legislative.gov.in/sites/default/files/A1989-33.pdf"
+  },
+  {
+    "category": "supporting_act",
+    "name": "NDPS Act 1985",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/ndps_act_1985.pdf",
+    "status": "failed",
+    "source": "https://legislative.gov.in/sites/default/files/A1985-61.pdf",
+    "detail": "404 Client Error: Not Found for url: https://www.legislative.gov.in/sites/default/files/A1985-61.pdf"
+  },
+  {
+    "category": "supporting_act",
+    "name": "POCSO Act 2012",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/pocso_act_2012.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/2079/1/AA2012-32.pdf",
+    "detail": ""
+  },
+  {
+    "category": "supporting_act",
+    "name": "Motor Vehicles Act 1988",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/statutes/motor_vehicles_act_1988.pdf",
+    "status": "downloaded",
+    "source": "https://www.indiacode.nic.in/bitstream/123456789/9460/1/a1988-59.pdf",
+    "detail": ""
+  },
+  {
+    "category": "huggingface_dataset",
+    "name": "IndianBailJudgments-1200",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/research_datasets/IndianBailJudgments-1200",
+    "status": "downloaded",
+    "source": "https://huggingface.co/datasets/SnehaDeshmukh/IndianBailJudgments-1200",
+    "detail": ""
+  },
+  {
+    "category": "huggingface_dataset",
+    "name": "Aalap Instruction Dataset",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/research_datasets/aalap_instruction_dataset",
+    "status": "access_required",
+    "source": "https://huggingface.co/datasets/opennyaiorg/aalap_instruction_dataset",
+    "detail": "401 Client Error. (Request ID: Root=1-69e49397-45d2b652439318b93ee51614;ad90dbac-c0a1-4252-920b-714977519eed)\n\nCannot access gated repo for url https://huggingface.co/datasets/opennyaiorg/aalap_instruction_dataset/resolve/44f926923f1e5c6ca0ab45bff950764083d84e9a/.gitattributes.\nAccess to dataset opennyaiorg/aalap_instruction_dataset is restricted. You must have access to it and be authenticated to access it. Please log in."
+  },
+  {
+    "category": "huggingface_dataset",
+    "name": "IL-TUR",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/benchmarks/IL-TUR",
+    "status": "access_required",
+    "source": "https://huggingface.co/datasets/Exploration-Lab/IL-TUR",
+    "detail": "401 Client Error. (Request ID: Root=1-69e49398-51418b9462b366e77dfd2b60;adb353ac-0637-4ed0-9f0d-381a8e0c1ea0)\n\nCannot access gated repo for url https://huggingface.co/datasets/Exploration-Lab/IL-TUR/resolve/d16219ad0423cc181ec8460d930fd10a907664b6/.gitattributes.\nAccess to dataset Exploration-Lab/IL-TUR is restricted. You must have access to it and be authenticated to access it. Please log in."
+  },
+  {
+    "category": "dataset_access",
+    "name": "NyayaAnumana corpus",
+    "target": "/mnt/d/Projects/AI & Society/data/legal_documents/research_datasets/NyayaAnumana",
+    "status": "access_required",
+    "source": "https://github.com/ShubhamKumarNigam/NyayaAnumana-and-INLegalLlama",
+    "detail": "The public repository points to a Google Form for dataset access rather than a direct downloadable corpus."
+  }
+]
